@@ -1,0 +1,26 @@
+Package: riclpm
+Type: Package
+Title: Easy Analysis for RI-CLPM and CLPM
+Version: 0.1.0
+Author: Xiagang Song <18859197076@163.com>
+Maintainer: Xiagang Song <18859197076@163.com>
+Description: A wrapper for 'lavaan' to easily estimate, extract results from, and visualize Random Intercept Cross-Lagged Panel Models (RI-CLPM) and traditional Cross-Lagged Panel Models (CLPM). Developed by Xiagang Song (Shihezi University; East China University of Science and Technology).
+License: GPL-3
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.2
+Roxygen: list(markdown = TRUE)
+Imports: 
+    lavaan (>= 0.6),
+    semPlot,
+    qgraph,
+    dplyr,
+    magrittr,
+    broom,
+    haven,
+    graphics
+Suggests: 
+    knitr,
+    rmarkdown
+Depends: 
+    R (>= 3.5)
