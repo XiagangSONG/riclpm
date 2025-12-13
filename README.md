@@ -19,14 +19,14 @@ You can install the development version of RICLPM from GitHub with:
 
 ```r
 # install.packages("devtools")
-devtools::install_github("XiagangSong/RICLPM")
+devtools::install_github("XiagangSong/riclpm")
 ```
 
 ## 🚀 Quick Start
 ### 1. Load Package and Data
 The package comes with simulated datasets (riclpm_data and riclpm_z_data) to help you get started.
 ```r
-library(RICLPM)
+library(riclpm)
 library(lavaan)
 ```
 Load example data (5 waves of X and Y)
